@@ -52,16 +52,27 @@
 </div>
 
 <!-- FINANCEMENT TICKER -->
+<!-- FINANCEMENT TICKER -->
 <div class="fin-ticker">
-  <div class="fin-ticker-track">
-    <span class="fin-ticker-item">
-      <span>🏅</span>
-      <span class="tick-hl">Certifiée Qualiopi</span>
-      <span class="tick-sep"> — </span>
-      <span>Formation 100% Finançable</span>
-    </span>
+  <div class="fin-ticker-marquee">
+    <div class="fin-ticker-track">
+      <span class="fin-ticker-item">
+        <span>🏅</span>
+        <span class="tick-hl">Certifiée Qualiopi</span>
+        <span class="tick-sep">—</span>
+        <span>Formation 100% finançable</span>
+      </span>
+
+      <span class="fin-ticker-item" aria-hidden="true">
+        <span>🏅</span>
+        <span class="tick-hl">Certifiée Qualiopi</span>
+        <span class="tick-sep">—</span>
+        <span>Formation 100% finançable</span>
+      </span>
+    </div>
   </div>
 </div>
+
 <!-- HERO -->
 <section id="hero">
   <canvas id="heroParticles"></canvas>
@@ -70,16 +81,19 @@
   <div class="hero-inner">
     <div>
       <h1 class="hero-h1">
-        Libère ton corps,
+        <span class="hero-line hero-line-main">
+          <span>Libère</span>
+          <span>ton</span>
+          <span>corps,</span>
+        </span>
         <span class="wave">libère ta voix.</span>
-        <!--  <span class="subline">Pour enfin chanter sans forcer.</span>  -->
       </h1>
-      <p class="hero-sub">Stop au <strong>forçage</strong> et <strong>fatigue vocale</strong>, aux aigus qui disparaissent, aux blocages et tensions, à l’instabilité, au manque de puissance...
-      <br>Grâce à une <strong>méthode UNIQUE</strong> basée sur le CORPS qui mêle <strong>ostéopathie, rééducation </strong> et <strong> technique vocal</strong>.</p>
-      <div class="hero-eyebrow"><span class="dot-pulse"></span> Ostéopathe de la Voix·</div>
+      <p class="hero-sub">Stop au <strong>forçage</strong> et <strong>fatigue vocale</strong>, aux <strong>aigus qui disparaissent</strong>, aux <strong>blocages</strong> et <strong>tensions</strong>, à l’<strong>instabilité</strong>, au <strong>manque de puissance</strong>...
+      <br><br>Grâce à une <strong>méthode UNIQUE</strong> basée sur <strong>le CORPS</strong> qui mêle <strong>ostéopathie, rééducation </strong> et <strong> technique vocal</strong>.</p>
+      <div class="hero-eyebrow"><span class="dot-pulse"></span> Ostéopathe D.O. de la Voix·</div>
       <div class="hero-btns">
-        <a href="#paiement" class="btn-main">Découvrir les accompagnements →</a>
-        <a href="#temoignages" class="btn-ghost">▶ Voir les résultats</a>
+        <a href="#programme" class="btn-main">Découvrir les accompagnements →</a>
+        <a href="#videos" class="btn-ghost">▶ Voir les résultats</a>
       </div>
       <!-- Ancienne version
       <div class="hero-stats">
@@ -170,33 +184,64 @@
   </div>
 </section>
 
-</div>
 
 <!-- LOGOS SECTION -->
 <div class="logos-section">
-  <div class="logos-label">Ils me font confiance</div>
   <div class="logos-carousel">
     <button class="logos-arr logos-arr-prev" onclick="logoMove(-1)">←</button>
     <div class="logos-track-wrap">
-    <div class="logos-track" id="logosTrack">
-      <span class="logo-item">🦁 Le Roi Lion</span><span class="logo-sep">·</span>
-      <span class="logo-item">🎭 Théâtre Mogador</span><span class="logo-sep">·</span>
-      <span class="logo-item">🎪 Comédie Musicale Paris</span><span class="logo-sep">·</span>
-      <span class="logo-item">🎬 Artistes Lyriques</span><span class="logo-sep">·</span>
-      <span class="logo-item">🎙️ Chanteurs Pro</span><span class="logo-sep">·</span>
-      <span class="logo-item">🎤 Coachs Vocaux</span><span class="logo-sep">·</span>
-      <span class="logo-item">🩺 Ostéopathes</span><span class="logo-sep">·</span>
-      <span class="logo-item">🌟 +1000 Voix</span><span class="logo-sep">·</span>
-      <!-- Duplicate for infinite scroll -->
-      <span class="logo-item">🦁 Le Roi Lion</span><span class="logo-sep">·</span>
-      <span class="logo-item">🎭 Théâtre Mogador</span><span class="logo-sep">·</span>
-      <span class="logo-item">🎪 Comédie Musicale Paris</span><span class="logo-sep">·</span>
-      <span class="logo-item">🎬 Artistes Lyriques</span><span class="logo-sep">·</span>
-      <span class="logo-item">🎙️ Chanteurs Pro</span><span class="logo-sep">·</span>
-      <span class="logo-item">🎤 Coachs Vocaux</span><span class="logo-sep">·</span>
-      <span class="logo-item">🩺 Ostéopathes</span><span class="logo-sep">·</span>
-      <span class="logo-item">🌟 +1000 Voix</span><span class="logo-sep">·</span>
-    </div>
+      <div class="logos-track" id="logosTrack">
+
+        <div class="logo-item logo-card">
+          <img src="assets/images/gospelcity-logo.jpeg" alt="Gospel City">
+        </div>
+
+        <div class="logo-item logo-card">
+          <img src="assets/images/mogador-logo.png" alt="Théâtre Mogador">
+        </div>
+
+        <div class="logo-item logo-card">
+          <img src="assets/images/roilion-logo.jpeg" alt="Le Roi Lion">
+        </div>
+
+        <div class="logo-item logo-card">
+          <img src="assets/images/stage-logo.png" alt="Stage">
+        </div>
+
+        <div class="logo-item logo-card">
+          <img src="assets/images/studioperreire-logo.png" alt="Studio Pereire">
+        </div>
+
+        <div class="logo-item logo-card">
+          <img src="assets/images/vocalup-logo.png" alt="Vocalup">
+        </div>
+
+        <!-- Duplicate pour le scroll infini -->
+        <div class="logo-item logo-card">
+          <img src="assets/images/gospelcity-logo.jpeg" alt="Gospel City">
+        </div>
+
+        <div class="logo-item logo-card">
+          <img src="assets/images/mogador-logo.png" alt="Théâtre Mogador">
+        </div>
+
+        <div class="logo-item logo-card">
+          <img src="assets/images/roilion-logo.jpeg" alt="Le Roi Lion">
+        </div>
+
+        <div class="logo-item logo-card">
+          <img src="assets/images/stage-logo.png" alt="Stage">
+        </div>
+
+        <div class="logo-item logo-card">
+          <img src="assets/images/studioperreire-logo.png" alt="Studio Pereire">
+        </div>
+
+        <div class="logo-item logo-card">
+          <img src="assets/images/vocalup-logo.png" alt="Vocalup">
+        </div>
+
+      </div>
     </div>
     <button class="logos-arr logos-arr-next" onclick="logoMove(1)">→</button>
   </div>
@@ -246,10 +291,45 @@
   </div>
 </section> -->
 
-<!-- LEAD MAGNET nouvelle version -->
+<!-- STORY -->
+<section id="story">
+  <div class="story-wrap">
+    <div class="rv">
+      <div class="story-photo">
+        <img src="assets/images/salome2.jpg" alt="Salomé Sebbag">
+        <div class="story-photo-decor"></div>
+      </div>
+      <!-- <div class="sbadges">
+        <div class="sbadge"><span class="sbadge-ico">🏅</span><div><div class="sbadge-t">Certifiée Qualiopi</div><div class="sbadge-s">100% remboursable AFDAS/OPCO</div></div></div>
+        <div class="sbadge"><span class="sbadge-ico">🎭</span><div><div class="sbadge-t">Le Roi Lion · Mogador</div><div class="sbadge-s">Comédie musicale de renom</div></div></div>
+        <a href="https://www.doctolib.fr/osteopathe/paris/salome-sebbag" target="_blank" rel="noopener" class="sbadge" style="text-decoration:none;transition:all .2s;" onmouseover="this.style.borderLeft='3px solid var(--coral)'" onmouseout="this.style.borderLeft='none'">
+          <span class="sbadge-ico">📍</span><div><div class="sbadge-t">Cabinet à Paris</div><div class="sbadge-s" style="color:var(--coral);font-weight:600;">Prendre RDV →</div></div>
+        </a>
+        <a href="https://www.instagram.com/salomesebbag/" target="_blank" rel="noopener" class="sbadge" style="text-decoration:none;">
+          <span class="sbadge-ico">📱</span><div><div class="sbadge-t">+30K abonnés</div><div class="sbadge-s" style="color:var(--coral);font-weight:600;">@salomesebbag →</div></div>
+        </a>
+      </div> -->
+    </div>
+    <div class="story-text rv rv2">
+      <!-- <div class="tag tag-coral">Mon histoire</div> -->
+      <h2 class="sh2"><em>Salome Sebbag<br></em></h2>
+      <p>Je suis <strong>ostéopathe spécialisée dans la voix.</strong> Ce qui veut dire que quand tu travailles avec moi, je ne t'apprends pas juste à chanter. Je comprends ce qui se passe dans ton corps, anatomiquement.</p>
+      <p>Le larynx, le soutien abdominal, la mâchoire, la langue, les résonateurs, le système nerveux face au stress... Je travaille sur <strong>les vraies causes</strong> de ce qui bloque ta voix.</p>
+      <div class="highlight">"Près de 1 000 voix accompagnées — des troupes du Roi Lion au Théâtre Mogador, des artistes pro, des chanteurs amateurs. Et maintenant cette méthode, accessible à toi."</div>
+      <!-- <div class="creds">
+        <div class="cred"><div class="cred-ico">🩺</div><div class="cred-t">Ostéopathie vocale</div><div class="cred-d">Approche médicale et technique réunies</div></div>
+        <div class="cred"><div class="cred-ico">🎬</div><div class="cred-t">Comédies musicales</div><div class="cred-d">Mogador, Le Roi Lion et bien d'autres</div></div>
+        <div class="cred"><div class="cred-ico">🌍</div><div class="cred-t">Formation en ligne</div><div class="cred-d">Accès immédiat, depuis partout</div></div>
+        <div class="cred"><div class="cred-ico">✅</div><div class="cred-t">Qualiopi certifiée</div><div class="cred-d">AFDAS, OPCO — jusqu'à 100% pris en charge</div></div>
+      </div> -->
+    </div>
+  </div>
+</section>
 
+<!-- LEAD MAGNET nouvelle version -->
 <section id="leadmagnet">
   <div class="lm-inner rv">
+
     <div class="lm-content">
       <div class="tag tag-coral" style="margin-bottom:20px;">Un cadeau pour toi</div>
 
@@ -280,6 +360,13 @@
         </p>
       </div>
     </div>
+
+    <div class="lm-preview-card">
+      <img src="https://unizic.com/wp-content/uploads/2023/08/unizic-cours-de-chant-en-ligne.png" alt="Aperçu de la vidéo gratuite">
+      <div class="lm-preview-play">▶</div>
+      <div class="lm-preview-badge">Vidéo gratuite</div>
+    </div>
+
   </div>
 </section>
 
@@ -341,7 +428,7 @@
             L'objectif, c'est de comprendre quoi — et d'agir au bon endroit.
           </div>
 
-          <div class="quote-author">
+          <!-- <div class="quote-author">
             <div class="qa-av">
               <img src="assets/images/salome.jpg" alt="Salomé">
             </div>
@@ -349,7 +436,7 @@
               <div class="qa-name">Salomé Sebbag</div>
               <div class="qa-role">Ostéopathe de la Voix · Paris</div>
             </div>
-          </div>
+          </div> -->
         </div>
       </div>
     </div>
@@ -360,40 +447,6 @@
 <!-- WAVE DIVIDER -->
 <svg class="wave-divider" viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0,30 Q120,5 240,30 T480,30 T720,30 T960,30 T1200,30 T1440,30" fill="none" stroke="rgba(155,110,168,0.2)" stroke-width="2"/></svg>
 
-<!-- STORY -->
-<section id="story">
-  <div class="story-wrap">
-    <div class="rv">
-      <div class="story-photo">
-        <img src="assets/images/salome.jpg" alt="Salomé Sebbag">
-        <div class="story-photo-decor"></div>
-      </div>
-      <div class="sbadges">
-        <div class="sbadge"><span class="sbadge-ico">🏅</span><div><div class="sbadge-t">Certifiée Qualiopi</div><div class="sbadge-s">100% remboursable AFDAS/OPCO</div></div></div>
-        <div class="sbadge"><span class="sbadge-ico">🎭</span><div><div class="sbadge-t">Le Roi Lion · Mogador</div><div class="sbadge-s">Comédie musicale de renom</div></div></div>
-        <a href="https://www.doctolib.fr/osteopathe/paris/salome-sebbag" target="_blank" rel="noopener" class="sbadge" style="text-decoration:none;transition:all .2s;" onmouseover="this.style.borderLeft='3px solid var(--coral)'" onmouseout="this.style.borderLeft='none'">
-          <span class="sbadge-ico">📍</span><div><div class="sbadge-t">Cabinet à Paris</div><div class="sbadge-s" style="color:var(--coral);font-weight:600;">Prendre RDV →</div></div>
-        </a>
-        <a href="https://www.instagram.com/salomesebbag/" target="_blank" rel="noopener" class="sbadge" style="text-decoration:none;">
-          <span class="sbadge-ico">📱</span><div><div class="sbadge-t">+30K abonnés</div><div class="sbadge-s" style="color:var(--coral);font-weight:600;">@salomesebbag →</div></div>
-        </a>
-      </div>
-    </div>
-    <div class="story-text rv rv2">
-      <!-- <div class="tag tag-coral">Mon histoire</div> -->
-      <h2 class="sh2">Salome Sebbag<br><em></em></h2>
-      <p>Je suis <strong>ostéopathe spécialisée dans la voix.</strong> Ce qui veut dire que quand tu travailles avec moi, je ne t'apprends pas juste à chanter. Je comprends ce qui se passe dans ton corps, anatomiquement.</p>
-      <p>Le larynx, le soutien abdominal, la mâchoire, la langue, les résonateurs, le système nerveux face au stress... Je travaille sur <strong>les vraies causes</strong> de ce qui bloque ta voix.</p>
-      <div class="highlight">"Près de 1 000 voix accompagnées — des troupes du Roi Lion au Théâtre Mogador, des artistes pro, des chanteurs amateurs. Et maintenant cette méthode, accessible à toi."</div>
-      <!-- <div class="creds">
-        <div class="cred"><div class="cred-ico">🩺</div><div class="cred-t">Ostéopathie vocale</div><div class="cred-d">Approche médicale et technique réunies</div></div>
-        <div class="cred"><div class="cred-ico">🎬</div><div class="cred-t">Comédies musicales</div><div class="cred-d">Mogador, Le Roi Lion et bien d'autres</div></div>
-        <div class="cred"><div class="cred-ico">🌍</div><div class="cred-t">Formation en ligne</div><div class="cred-d">Accès immédiat, depuis partout</div></div>
-        <div class="cred"><div class="cred-ico">✅</div><div class="cred-t">Qualiopi certifiée</div><div class="cred-d">AFDAS, OPCO — jusqu'à 100% pris en charge</div></div>
-      </div> -->
-    </div>
-  </div>
-</section>
 
 <!-- <div class="pullquote"><div class="pullquote-inner"><div class="pullquote-text">"Toi seul as la réponse à ton problème. Mon rôle, c'est seulement de te guider pour y arriver."</div><div class="pullquote-by">— Salomé Sebbag, Ostéopathe de la Voix</div></div></div> -->
 
@@ -464,9 +517,9 @@
           Ce que disent<br><em>mes patients.</em>
         </h2>
       </div>
-
+  <!--
       <div class="google-top-card rv rv2">
-        <div class="google-top-left">
+      <div class="google-top-left">
           <div class="google-top-icon">🔎</div>
           <div>
             <div class="google-top-label">Google Reviews</div>
@@ -476,7 +529,7 @@
           </div>
         </div>
         <a href="#" class="google-top-btn">Laisser un avis →</a>
-      </div>
+      </div> -->
     </div>
 
     <div class="testi-scroll-wrap rv rv2">
@@ -597,44 +650,257 @@
       <div class="tag tag-gold rv" style="color:#D4A020;">À ton tour de transformer ta voix</div>
       <h2 class="sh2 sh2-light rv rv1">3 programmes.<br><em>Une seule méthode.</em></h2>
     </div>
-    <div class="fin-anim-wrap rv" style="margin-bottom:40px;">
-      <span class="fin-anim-label">💰 100% finançable :</span>
-      <div class="fin-anim-badges">
-        <span class="fin-anim-badge">AFDAS</span>
-        <span class="fin-anim-badge">OPCO</span>
-        <span class="fin-anim-badge">France Travail</span>
-        <span class="fin-anim-badge">FIFPL</span>
-        <span class="fin-anim-badge">CPF</span>
+    <div class="financement-banner rv">
+      <div class="financement-banner-icon">💰</div>
+
+      <div class="financement-banner-text">
+        <div class="financement-banner-title">Pris en charge à 100%</div>
+
+        <div class="financement-banner-sub">
+          Formation 100% remboursée ·
+          <strong>AFDAS</strong> ·
+          <strong>OPCO</strong> ·
+          <strong>France Travail</strong> ·
+          <strong>FIFPL</strong>
+        </div>
       </div>
     </div>
     <div class="tab-nav rv">
-      <button class="tab-btn active" onclick="switchTab('resonne',this)"><span class="tab-ico">💻</span><span class="tab-name">Résonne</span><span class="tab-sub">Formation en ligne</span></button>
-      <button class="tab-btn" onclick="switchTab('performe',this)"><span class="tab-ico">🔥</span><span class="tab-name">Performe</span><span class="tab-sub">Stage 3 jours</span></button>
-      <button class="tab-btn" onclick="switchTab('rayonne',this)"><span class="tab-ico">✨</span><span class="tab-name">Rayonne</span><span class="tab-sub">Accompagnement sur mesure</span></button>
+      <button class="tab-btn active" onclick="switchTab('resonne',this)">
+        <span class="tab-ico">💻</span>
+        <span class="tab-name">Résonne</span>
+        <span class="tab-sub">Formation en ligne</span>
+      </button>
+
+      <button class="tab-btn" onclick="switchTab('performe',this)">
+        <span class="tab-ico">🔥</span>
+        <span class="tab-name">Performe</span>
+        <span class="tab-sub">Stage 3 jours</span>
+      </button>
+
+      <button class="tab-btn" onclick="switchTab('rayonne',this)">
+        <span class="tab-ico">✨</span>
+        <span class="tab-name">Rayonne</span>
+        <span class="tab-sub">Accompagnement sur mesure</span>
+      </button>
     </div>
-    <div class="tab-content" id="tab-resonne">
-      <div class="tab-header"><div><h3 class="tab-h">Résonne<br><br>Formation en ligne à ton rythme</h3>
-        <p class="tab-desc">7 modules complets pour libérer ta voix de l'intérieur, à ton rythme, depuis chez toi.</p>
+
+    <div class="tab-panels">
+
+      <div class="tab-content" id="tab-resonne">
+
+        <div class="tab-header">
+          <div>
+            <h3 class="tab-h">
+              Résonne<br><br>
+              7 modules complets pour enfin libérer ta voix de l'intérieur, à ton rythme, depuis chez toi.
+            </h3>
+            <p class="tab-desc">Formation en ligne à ton rythme</p>
+          </div>
+        </div>
+
+        <div class="resonne-modules">
+
+          <!-- MODULE 1 -->
+          <div class="mod m1" onclick="tMod(this)">
+            <div class="mod-head">
+              <span class="mod-num">MOD 01</span>
+              <span class="mod-title">Comprendre ta voix autrement</span>
+              <div style="display:flex;gap:12px;align-items:center;">
+                <span class="mod-tag">Fondations</span>
+                <span class="mod-arrow">+</span>
+              </div>
+            </div>
+            <div class="mod-body">
+              <div class="mod-body-in">
+                <div class="mod-progress"></div>
+                Vision ostéopathique, bases remises à l'endroit.
+                <div class="mod-pills">
+                  <span class="mod-pill">🎬 3 vidéos</span>
+                  <span class="mod-pill">📄 1 fiche PDF</span>
+                  <!-- <span class="mod-pill">⏱ ~25 min</span> -->
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- MODULE 2 -->
+          <div class="mod m2" onclick="tMod(this)">
+            <div class="mod-head">
+              <span class="mod-num">MOD 02</span>
+              <span class="mod-title">Pourquoi ton corps bloque ta voix</span>
+              <div style="display:flex;gap:12px;align-items:center;">
+                <span class="mod-tag">Ostéopathie</span>
+                <span class="mod-arrow">+</span>
+              </div>
+            </div>
+            <div class="mod-body">
+              <div class="mod-body-in">
+                <div class="mod-progress"></div>
+                Stress, tensions, réponse nerveuse — on comprend le mécanisme complet.
+                <div class="mod-pills">
+                  <span class="mod-pill">🎬 4 vidéos</span>
+                  <span class="mod-pill">🎧 Audio guidé</span>
+                  <!-- <span class="mod-pill">⏱ ~30 min</span> -->
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- MODULE 3 -->
+          <div class="mod m3" onclick="tMod(this)">
+            <div class="mod-head">
+              <span class="mod-num">MOD 03</span>
+              <span class="mod-title">La respiration, ton point de départ</span>
+              <div style="display:flex;gap:12px;align-items:center;">
+                <span class="mod-tag">Rééducation</span>
+                <span class="mod-arrow">+</span>
+              </div>
+            </div>
+            <div class="mod-body">
+              <div class="mod-body-in">
+                <div class="mod-progress"></div>
+                Exercices qui changent les automatismes en profondeur.
+                <div class="mod-pills">
+                  <span class="mod-pill">🎬 4 vidéos</span>
+                  <span class="mod-pill">🎧 Audio abdominal</span>
+                  <!-- <span class="mod-pill">⏱ ~25 min</span> -->
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- MODULE 4 -->
+          <div class="mod m4" onclick="tMod(this)">
+            <div class="mod-head">
+              <span class="mod-num">MOD 04</span>
+              <span class="mod-title">Le soutien — ton point d'appui</span>
+              <div style="display:flex;gap:12px;align-items:center;">
+                <span class="mod-tag">Technique vocale</span>
+                <span class="mod-arrow">+</span>
+              </div>
+            </div>
+            <div class="mod-body">
+              <div class="mod-body-in">
+                <div class="mod-progress"></div>
+                Clé voûte du chant sans forçage. Checklist pratique incluse.
+                <div class="mod-pills">
+                  <span class="mod-pill">🎬 4 vidéos</span>
+                  <span class="mod-pill">📄 Checklist soutien</span>
+                  <!-- <span class="mod-pill">⏱ ~30 min</span> -->
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- MODULE 5 -->
+          <div class="mod m5" onclick="tMod(this)">
+            <div class="mod-head">
+              <span class="mod-num">MOD 05</span>
+              <span class="mod-title">Larynx, langue et mâchoire en chant</span>
+              <div style="display:flex;gap:12px;align-items:center;">
+                <span class="mod-tag">Anatomie vocale</span>
+                <span class="mod-arrow">+</span>
+              </div>
+            </div>
+            <div class="mod-body">
+              <div class="mod-body-in">
+                <div class="mod-progress"></div>
+                Principales sources de tension — on les libère avec des exercices ciblés.
+                <div class="mod-pills">
+                  <span class="mod-pill">🎬 5 vidéos</span>
+                  <span class="mod-pill">🎧 2 audios guidés</span>
+                  <!-- <span class="mod-pill">⏱ ~35 min</span> -->
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- MODULE 6 -->
+          <div class="mod m6" onclick="tMod(this)">
+            <div class="mod-head">
+              <span class="mod-num">MOD 06</span>
+              <span class="mod-title">Ton cerveau : allié ou ennemi ?</span>
+              <div style="display:flex;gap:12px;align-items:center;">
+                <span class="mod-tag">Neurologie vocale</span>
+                <span class="mod-arrow">+</span>
+              </div>
+            </div>
+            <div class="mod-body">
+              <div class="mod-body-in">
+                <div class="mod-progress"></div>
+                Peur de la note, cercle vicieux — on comprend neurologiquement et on reprend le contrôle.
+                <div class="mod-pills">
+                  <span class="mod-pill">🎬 4 vidéos</span>
+                  <span class="mod-pill">🧠 Exercices cognitifs</span>
+                  <!-- <span class="mod-pill">⏱ ~25 min</span> -->
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- MODULE 7 -->
+          <div class="mod m7" onclick="tMod(this)">
+            <div class="mod-head">
+              <span class="mod-num">MOD 07</span>
+              <span class="mod-title">Chanter avec ses tripes</span>
+              <div style="display:flex;gap:12px;align-items:center;">
+                <span class="mod-tag">Émotionnel</span>
+                <span class="mod-arrow">+</span>
+              </div>
+            </div>
+            <div class="mod-body">
+              <div class="mod-body-in">
+                <div class="mod-progress"></div>
+                Corps, technique et émotion réunis. Chante avec toute ta puissance.
+                <div class="mod-pills">
+                  <span class="mod-pill">🎬 4 vidéos</span>
+                  <span class="mod-pill">📄 Fiche émotion/chanson</span>
+                  <span class="mod-pill">🎧 Mini-routine pré-scène</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- CTA EN BAS -->
+        <div class="tab-price-block no-price resonne-bottom-cta">
+          <div class="tab-price-sub">Satisfait ou remboursé 14 jours</div>
+
+          <a href="https://VOTRE_PAGE_RESONNE.systeme.io"
+             target="_blank"
+             class="btn-tab-cta">
+            Découvrir Résonne →
+          </a>
+        </div>
+
       </div>
-      <div class="tab-price-block no-price">
-        <!-- <div class="tab-price">597<span>€</span></div> -->
-        <div class="tab-price-sub">Satisfait ou remboursé 14 jours</div>
-        <a href="https://VOTRE_PAGE_RESONNE.systeme.io" target="_blank" class="btn-tab-cta">Découvrir Résonne →</a>
-      </div>
+
     </div>
-      <div>
-        <div class="mod m1" onclick="tMod(this)"><div class="mod-head"><span class="mod-num">MOD 01</span><span class="mod-title">Comprendre ta voix autrement</span><div style="display:flex;gap:12px;align-items:center;"><span class="mod-tag">Fondations</span><span class="mod-arrow">+</span></div></div><div class="mod-body"><div class="mod-body-in"><div class="mod-progress"></div>Vision ostéopathique, bases remises à l'endroit.<div class="mod-pills"><span class="mod-pill">🎬 3 vidéos</span><span class="mod-pill">📄 1 fiche PDF</span><span class="mod-pill">⏱ ~25 min</span></div></div></div></div>
-        <div class="mod m2" onclick="tMod(this)"><div class="mod-head"><span class="mod-num">MOD 02</span><span class="mod-title">Pourquoi ton corps bloque ta voix</span><div style="display:flex;gap:12px;align-items:center;"><span class="mod-tag">Ostéopathie</span><span class="mod-arrow">+</span></div></div><div class="mod-body"><div class="mod-body-in"><div class="mod-progress"></div>Stress, tensions, réponse nerveuse — on comprend le mécanisme complet.<div class="mod-pills"><span class="mod-pill">🎬 4 vidéos</span><span class="mod-pill">🎧 Audio guidé</span><span class="mod-pill">⏱ ~30 min</span></div></div></div></div>
-        <div class="mod m3" onclick="tMod(this)"><div class="mod-head"><span class="mod-num">MOD 03</span><span class="mod-title">La respiration, ton point de départ</span><div style="display:flex;gap:12px;align-items:center;"><span class="mod-tag">Rééducation</span><span class="mod-arrow">+</span></div></div><div class="mod-body"><div class="mod-body-in"><div class="mod-progress"></div>Exercices qui changent les automatismes en profondeur.<div class="mod-pills"><span class="mod-pill">🎬 4 vidéos</span><span class="mod-pill">🎧 Audio abdominal</span><span class="mod-pill">⏱ ~25 min</span></div></div></div></div>
-        <div class="mod m4" onclick="tMod(this)"><div class="mod-head"><span class="mod-num">MOD 04</span><span class="mod-title">Le soutien — ton point d'appui</span><div style="display:flex;gap:12px;align-items:center;"><span class="mod-tag">Technique vocale</span><span class="mod-arrow">+</span></div></div><div class="mod-body"><div class="mod-body-in"><div class="mod-progress"></div>Clé voûte du chant sans forçage. Checklist pratique incluse.<div class="mod-pills"><span class="mod-pill">🎬 4 vidéos</span><span class="mod-pill">📄 Checklist soutien</span><span class="mod-pill">⏱ ~30 min</span></div></div></div></div>
-        <div class="mod m5" onclick="tMod(this)"><div class="mod-head"><span class="mod-num">MOD 05</span><span class="mod-title">Larynx, langue et mâchoire en chant</span><div style="display:flex;gap:12px;align-items:center;"><span class="mod-tag">Anatomie vocale</span><span class="mod-arrow">+</span></div></div><div class="mod-body"><div class="mod-body-in"><div class="mod-progress"></div>Principales sources de tension — on les libère avec des exercices ciblés.<div class="mod-pills"><span class="mod-pill">🎬 5 vidéos</span><span class="mod-pill">🎧 2 audios guidés</span><span class="mod-pill">⏱ ~35 min</span></div></div></div></div>
-        <div class="mod m6" onclick="tMod(this)"><div class="mod-head"><span class="mod-num">MOD 06</span><span class="mod-title">Ton cerveau : allié ou ennemi ?</span><div style="display:flex;gap:12px;align-items:center;"><span class="mod-tag">Neurologie vocale</span><span class="mod-arrow">+</span></div></div><div class="mod-body"><div class="mod-body-in"><div class="mod-progress"></div>Peur de la note, cercle vicieux — on comprend neurologiquement et on reprend le contrôle.<div class="mod-pills"><span class="mod-pill">🎬 4 vidéos</span><span class="mod-pill">🧠 Exercices cognitifs</span><span class="mod-pill">⏱ ~25 min</span></div></div></div></div>
-        <div class="mod m7" onclick="tMod(this)"><div class="mod-head"><span class="mod-num">MOD 07</span><span class="mod-title">Chanter avec ses tripes</span><div style="display:flex;gap:12px;align-items:center;"><span class="mod-tag">Émotionnel</span><span class="mod-arrow">+</span></div></div><div class="mod-body"><div class="mod-body-in"><div class="mod-progress"></div>Corps, technique et émotion réunis. Chante avec toute ta puissance.<div class="mod-pills"><span class="mod-pill">🎬 4 vidéos</span><span class="mod-pill">📄 Fiche émotion/chanson</span><span class="mod-pill">🎧 Mini-routine pré-scène</span></div></div></div></div>
+
+            <div class="mod-body">
+              <div class="mod-body-in">
+                <div class="mod-progress"></div>
+                Corps, technique et émotion réunis. Chante avec toute ta puissance.
+
+                <div class="mod-pills">
+                  <span class="mod-pill">🎬 4 vidéos</span>
+                  <span class="mod-pill">📄 Fiche émotion/chanson</span>
+                  <span class="mod-pill">🎧 Mini-routine pré-scène</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
       </div>
+
     </div>
-    <div class="tab-content" id="tab-performe" style="display:none;">
+
+  <div class="tab-content" id="tab-performe" style="display:none;">
       <div class="tab-header"><div><h3 class="tab-h">Performe <br><br>Stage Intensif 3 Jours</h3>
-        <p class="tab-desc">3 jours en immersion totale pour transformer ta voix durablement.<br>Guidée et personnalisée.</p></div><div class="tab-price-block"><div class="tab-price" style="font-size:28px;padding-top:8px;">Liste d'attente</div><div class="tab-price-sub">Places limitées · Sur candidature</div><button onclick="openMeet('performe')" class="btn-tab-cta" style="background:linear-gradient(135deg,var(--coral),var(--rose));border:none;cursor:pointer;font-family:'DM Sans',sans-serif;">Je m’inscris à la prochaine date →</button></div></div>
+        <p class="tab-desc">3 jours en immersion totale pour transformer ta voix durablement.<br>Guidée et personnalisée.</p></div><div class="tab-price-block"><div class="tab-price" style="font-size:28px;padding-top:8px;"></div><div class="tab-price-sub">Places limitées · Sur candidature</div><button onclick="openMeet('performe')" class="btn-tab-cta" style="background:linear-gradient(135deg,var(--coral),var(--rose));border:none;cursor:pointer;font-family:'DM Sans',sans-serif;">Je m’inscris à la prochaine date →</button></div></div>
       <div class="performe-grid">
         <div class="pday"><div class="pday-num">Jour 1</div><div class="pday-title">Libérer le corps</div><div class="pday-desc">Bilan ostéopathique individuel, travail des tensions profondes, séances de relâchement en groupe.</div><div class="mod-pills" style="margin-top:14px;"><span class="mod-pill">🩺 Bilan individuel</span><span class="mod-pill">🧘 Relâchement collectif</span></div></div>
         <div class="pday"><div class="pday-num">Jour 2</div><div class="pday-title">Construire la technique</div><div class="pday-desc">Modules techniques en profondeur : soutien, respiration, larynx, résonateurs. Mise en pratique sur des chansons réelles.</div><div class="mod-pills" style="margin-top:14px;"><span class="mod-pill">🎶 Technique vocale</span><span class="mod-pill">🎵 Mise en pratique</span></div></div>
@@ -675,6 +941,7 @@
       </div>
       <!-- <div class="rayonne-cta-box"><p style="font-family:'Fraunces',serif;font-style:italic;font-size:20px;color:rgba(255,255,255,.9);margin-bottom:20px;">"Rayonne n'est pas une formation. C'est une transformation."</p><button onclick="openMeet('rayonne')" class="btn-tab-cta" style="background:linear-gradient(135deg,var(--lavender),var(--rose));display:inline-flex;border:none;cursor:pointer;font-family:'DM Sans',sans-serif;">📞 Réserver un appel Rayonne →</button></div> -->
     </div>
+    </div>
   </div>
 </section>
 
@@ -691,6 +958,197 @@
     </div>
   </div>
 </section> -->
+
+<!-- QUIZ -->
+<section id="quiz">
+  <div class="quiz-wrap">
+    <div class="quiz-card">
+      <div class="qz" id="qz-intro"><div class="qz-label">✨ Diagnostic vocal gratuit</div><h2 class="qz-h">Quel <em>programme</em> est fait pour toi ?</em></h2><p class="qz-sub">Découvre quel accompagnement te correspond le mieux.</p><button class="btn-main" onclick="startQz()" style="margin:0 auto;display:inline-flex;">Répondre au questionnaire →</button></div>
+      <div class="qz" id="qz-steps" style="display:none;">
+        <div class="qz-progress" id="qzProg"></div>
+        <div id="qz-s0"><div class="qz-q">Quel est ton rapport au chant ?</div><div class="qz-opts"><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">🎤</span>Chanteur·se amateur</div><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">🎭</span>Artiste professionnel·le</div><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">🎓</span>Prof de chant / coach</div><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">🌱</span>Débutant·e</div></div></div>
+        <div id="qz-s1" style="display:none;"><div class="qz-q">Ton problème principal ?</div><div class="qz-opts"><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">😤</span>Tensions, forçage</div><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">📉</span>Voix qui fatigue vite</div><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">🧠</span>Blocage mental</div><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">🎵</span>Difficultés techniques</div></div></div>
+        <div id="qz-s2" style="display:none;"><div class="qz-q">As-tu déjà suivi des cours ?</div><div class="qz-opts"><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">❌</span>Non, jamais</div><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">📚</span>Quelques cours</div><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">🔄</span>Plusieurs années</div><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">🎯</span>Oui, sans résultat</div></div></div>
+        <div id="qz-s3" style="display:none;"><div class="qz-q">À quelle fréquence utilises-tu ta voix ?</div><div class="qz-opts"><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">🌙</span>Rarement</div><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">📅</span>Quelques fois/semaine</div><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">⚡</span>Tous les jours</div><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">🎪</span>En spectacle</div></div></div>
+        <div id="qz-s4" style="display:none;"><div class="qz-q">Ton objectif avec Résonne ?</div><div class="qz-opts"><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">🔓</span>Libérer ma voix</div><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">🚀</span>Développer ma puissance</div><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">😌</span>Retrouver le plaisir</div><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">🏆</span>Professionnaliser</div></div></div>
+        <div class="qz-nav"><button class="btn-qz-back" id="qzBack" onclick="qzPrev()" style="display:none;">← Retour</button><button class="btn-qz-next" id="qzNext" onclick="qzNext()" disabled>Continuer →</button></div>
+      </div>
+      <div class="qz" id="qz-form" style="display:none;"><div class="qz-label">Presque là ✦</div><h2 class="qz-h" style="font-size:28px;">Où envoyer ton analyse ?</h2><p class="qz-sub" style="margin-bottom:28px;">Profil vocal + exercices — gratuitement.</p><div style="max-width:360px;margin:0 auto;"><input type="text" class="qz-input" placeholder="Ton prénom" id="qzPrenom"><input type="email" class="qz-input" placeholder="Ton adresse email" id="qzEmail"><button class="btn-main" onclick="submitQz()" style="width:100%;justify-content:center;border-radius:12px;">Recevoir mon analyse →</button><p style="font-size:12px;color:rgba(255,255,255,.2);text-align:center;margin-top:12px;">Aucun spam.</p></div></div>
+      <div class="qz" id="qz-result" style="display:none;"><div style="font-size:60px;margin-bottom:20px;">✦</div><h2 class="qz-h" id="qzResTitle"></h2><p class="qz-sub" id="qzResText" style="margin-bottom:32px;"></p><a href="#paiement" class="btn-main" style="margin:0 auto;display:inline-flex;">Rejoindre Résonne →</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRO + CABINET -->
+<section id="pro">
+  <div class="pro-inner">
+    <div class="pro-header rv">
+      <div class="tag tag-mint" style="display:inline-flex;">Offres professionnelles</div>
+      <h2 class="sh2 rv rv1" style="text-align:center;">Formation sur mesure</h2>
+      <p class="sp rv rv2" style="text-align:center;margin:0 auto;">
+        Tu es une entreprise, une production, un artiste, et tu souhaites un accompagnement personnalisé avec Salomé.
+      </p>
+    </div>
+
+    <div class="pro-grid rv rv2">
+
+      <!-- SÉANCES INDIVIDUELLES -->
+      <div class="pro-card">
+        <h3 style="font-family:'Fraunces',serif;font-size:26px;font-weight:600;color:var(--ink);margin-bottom:12px;">
+          Séances individuelles
+        </h3>
+
+        <p style="font-size:15px;color:var(--textm);line-height:1.75;margin-bottom:28px;">
+          Consultations en cabinet à Paris. Bilan vocal complet ou suivi thérapeutique personnalisé
+        </p>
+
+        <div style="display:flex;flex-direction:column;gap:16px;margin-bottom:32px;">
+          <div class="soin-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+              <strong style="font-size:16px;color:var(--ink);">Séance diagnostique</strong>
+              <span style="font-family:'Fraunces',serif;font-size:24px;font-weight:700;color:var(--coral);">150€</span>
+            </div>
+            <p style="font-size:13px;color:var(--textm);line-height:1.5;">
+              Bilan ostéopathique vocal complet, identification des blocages, recommandations personnalisées. Durée : 1h.
+            </p>
+          </div>
+
+          <div class="soin-card featured">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+              <div>
+                <strong style="font-size:16px;color:var(--ink);">Pack 5 séances</strong>
+                <span style="display:block;font-size:11px;color:var(--coral);font-weight:700;margin-top:2px;">
+                  ⭐ RECOMMANDÉ
+                </span>
+              </div>
+              <span style="font-family:'Fraunces',serif;font-size:24px;font-weight:700;color:var(--coral);">680€</span>
+            </div>
+
+            <p style="font-size:13px;color:var(--textm);line-height:1.5;">
+              Suivi thérapeutique sur 5 séances. Programme progressif adapté. Économie de 70€.
+            </p>
+          </div>
+        </div>
+
+        <button onclick="openBooking()" class="btn-main" style="display:flex;justify-content:center;width:100%;">
+          📅 Prendre rendez-vous →
+        </button>
+      </div>
+
+      <!-- FORMATION CHEZ VOUS -->
+      <div class="pro-card">
+
+        <h3 style="font-family:'Fraunces',serif;font-size:26px;font-weight:600;color:var(--ink);margin-bottom:12px;">
+        🏢 Formation directement chez vous
+        </h3>
+
+        <p style="font-size:15px;color:var(--textm);line-height:1.75;margin-bottom:24px;">
+          Masterclass • Entreprise • Théâtre • Production
+        </p>
+
+        <div class="pro-service-box">
+
+          <p class="pro-service-intro">
+            Formation <strong>« voix parlée »</strong> en entreprise, coaching d’artistes, interventions pour productions, équipes et théâtres.
+          </p>
+
+          <div class="pro-service-list">
+
+            <div class="pro-service-item">
+              <span class="psi-icon">🎯</span>
+              <span>Programme sur mesure selon vos besoins</span>
+            </div>
+
+            <div class="pro-service-item">
+              <span class="psi-icon">🏢</span>
+              <span>Intervention directement sur site</span>
+            </div>
+
+            <div class="pro-service-item">
+              <span class="psi-icon">👤</span>
+              <span>Coaching individuel ou en groupe</span>
+            </div>
+
+            <div class="pro-service-item">
+              <span class="psi-icon">✅</span>
+              <span>Organisme de formation certifié</span>
+            </div>
+
+          </div>
+
+        </div>
+
+        <div class="b2b-form-shell">
+          <form id="b2bForm" class="b2b-form" action="#" method="POST">
+            <div class="form-grid-2">
+              <div>
+                <label class="field-label field-label-light">Nom & prénom</label>
+                <input type="text" name="nom" class="field-input field-input-light" placeholder="Marie Dupont" required>
+              </div>
+
+              <div>
+                <label class="field-label field-label-light">Email</label>
+                <input type="email" name="email" class="field-input field-input-light" placeholder="marie@email.com" required>
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div>
+                <label class="field-label field-label-light">Téléphone</label>
+                <input type="tel" name="telephone" class="field-input field-input-light" placeholder="+33 6 XX XX XX XX">
+              </div>
+
+              <div>
+                <label class="field-label field-label-light">Sujet</label>
+                <input type="text" name="objet" class="field-input field-input-light" placeholder="Masterclass, entreprise, production...">
+              </div>
+            </div>
+
+            <label class="field-label field-label-light">Message</label>
+            <textarea name="message" class="field-textarea field-textarea-light" rows="4" placeholder="Décrivez brièvement votre besoin, le contexte, le nombre de personnes, le lieu, les dates souhaitées..."></textarea>
+
+            <button type="submit" class="b2b-submit-btn">Envoyer →</button>
+          </form>
+        </div>
+
+        <div id="b2bFormWrap" style="display:none;">
+          <form id="b2bForm" onsubmit="submitB2B(event)" action="https://formspree.io/f/FORMSPREE_ID" method="POST">
+            <div class="form-grid-2">
+              <div>
+                <label class="field-label">Votre nom</label>
+                <input type="text" name="nom" class="field-input" placeholder="Marie Dupont" required>
+              </div>
+
+              <div>
+                <label class="field-label">Structure / Production</label>
+                <input type="text" name="structure" class="field-input" placeholder="Théâtre du Nord" required>
+              </div>
+            </div>
+
+            <label class="field-label">Email professionnel</label>
+            <input type="email" name="email" class="field-input" placeholder="contact@structure.fr" required>
+
+            <label class="field-label">Téléphone</label>
+            <input type="tel" name="telephone" class="field-input" placeholder="+33 6 XX XX XX XX">
+
+            <label class="field-label">Votre projet</label>
+            <textarea name="message" class="field-textarea" rows="3" placeholder="Décrivez votre équipe, le contexte, vos besoins..."></textarea>
+
+            <button type="submit" class="btn-main" style="width:100%;justify-content:center;">
+              Envoyer ma demande →
+            </button>
+          </form>
+        </div>
+
+        <div id="b2b-merci" style="display:none;background:rgba(155,110,168,.08);border:1px solid rgba(155,110,168,.3);border-radius:12px;padding:16px;text-align:center;margin-top:12px;">
+          <p style="font-size:15px;font-weight:600;color:var(--ink);">✅ Message reçu !</p>
+          <p style="font-size:13px;color:var(--textm);margin-top:4px;">Salomé vous répondra sous 48h.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
 
 <!-- FAQ -->
 <section id="faq">
@@ -711,7 +1169,7 @@
   <div class="cta-inner">
     <h2 class="cta-h">Si t'es encore là —<br><em>c'est que ça a résonné.</em></h2>
     <p class="cta-sub">De l'autre côté de cette formation, il y a une voix libérée, puissante. Et ce plaisir de chanter que tu avais perdu.</p>
-    <a href="https://VOTRE_PAGE_RESONNE.systeme.io" target="_blank" class="cta-btn">Je retrouve ma voix</a>
+    <a href="#programme" class="cta-btn">Je retrouve ma voix</a>
     <!-- <div class="cta-chips">
       <div class="cta-chip">Garantie 14 jours</div>
       <div class="cta-chip">Accès immédiat</div>
@@ -751,25 +1209,7 @@
   </div>
 </section> -->
 
-<!-- QUIZ -->
-<section id="quiz">
-  <div class="quiz-wrap">
-    <div class="quiz-card">
-      <div class="qz" id="qz-intro"><div class="qz-label">✨ Diagnostic vocal gratuit</div><h2 class="qz-h">Quel <em>programme</em> est fait pour toi ?</em></h2><p class="qz-sub">Découvre quel accompagnement te correspond le mieux.</p><button class="btn-main" onclick="startQz()" style="margin:0 auto;display:inline-flex;">Répondre au questionnaire →</button></div>
-      <div class="qz" id="qz-steps" style="display:none;">
-        <div class="qz-progress" id="qzProg"></div>
-        <div id="qz-s0"><div class="qz-q">Quel est ton rapport au chant ?</div><div class="qz-opts"><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">🎤</span>Chanteur·se amateur</div><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">🎭</span>Artiste professionnel·le</div><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">🎓</span>Prof de chant / coach</div><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">🌱</span>Débutant·e</div></div></div>
-        <div id="qz-s1" style="display:none;"><div class="qz-q">Ton problème principal ?</div><div class="qz-opts"><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">😤</span>Tensions, forçage</div><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">📉</span>Voix qui fatigue vite</div><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">🧠</span>Blocage mental</div><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">🎵</span>Difficultés techniques</div></div></div>
-        <div id="qz-s2" style="display:none;"><div class="qz-q">As-tu déjà suivi des cours ?</div><div class="qz-opts"><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">❌</span>Non, jamais</div><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">📚</span>Quelques cours</div><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">🔄</span>Plusieurs années</div><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">🎯</span>Oui, sans résultat</div></div></div>
-        <div id="qz-s3" style="display:none;"><div class="qz-q">À quelle fréquence utilises-tu ta voix ?</div><div class="qz-opts"><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">🌙</span>Rarement</div><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">📅</span>Quelques fois/semaine</div><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">⚡</span>Tous les jours</div><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">🎪</span>En spectacle</div></div></div>
-        <div id="qz-s4" style="display:none;"><div class="qz-q">Ton objectif avec Résonne ?</div><div class="qz-opts"><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">🔓</span>Libérer ma voix</div><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">🚀</span>Développer ma puissance</div><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">😌</span>Retrouver le plaisir</div><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">🏆</span>Professionnaliser</div></div></div>
-        <div class="qz-nav"><button class="btn-qz-back" id="qzBack" onclick="qzPrev()" style="display:none;">← Retour</button><button class="btn-qz-next" id="qzNext" onclick="qzNext()" disabled>Continuer →</button></div>
-      </div>
-      <div class="qz" id="qz-form" style="display:none;"><div class="qz-label">Presque là ✦</div><h2 class="qz-h" style="font-size:28px;">Où envoyer ton analyse ?</h2><p class="qz-sub" style="margin-bottom:28px;">Profil vocal + exercices — gratuitement.</p><div style="max-width:360px;margin:0 auto;"><input type="text" class="qz-input" placeholder="Ton prénom" id="qzPrenom"><input type="email" class="qz-input" placeholder="Ton adresse email" id="qzEmail"><button class="btn-main" onclick="submitQz()" style="width:100%;justify-content:center;border-radius:12px;">Recevoir mon analyse →</button><p style="font-size:12px;color:rgba(255,255,255,.2);text-align:center;margin-top:12px;">Aucun spam.</p></div></div>
-      <div class="qz" id="qz-result" style="display:none;"><div style="font-size:60px;margin-bottom:20px;">✦</div><h2 class="qz-h" id="qzResTitle"></h2><p class="qz-sub" id="qzResText" style="margin-bottom:32px;"></p><a href="#paiement" class="btn-main" style="margin:0 auto;display:inline-flex;">Rejoindre Résonne →</a></div>
-    </div>
-  </div>
-</section>
+
 
 <!-- PRICING -->
 <!-- <section id="pricing">
@@ -810,104 +1250,6 @@
   </div>
 </section> -->
 
-<!-- PRO + CABINET -->
-<section id="pro">
-  <div class="pro-inner">
-    <div class="pro-header rv">
-      <div class="tag tag-mint" style="display:inline-flex;">Offres professionnelles</div>
-      <h2 class="sh2 rv rv1" style="text-align:center;">Formation sur mesure</h2>
-      <p class="sp rv rv2" style="text-align:center;margin:0 auto;">Tu es une entreprise, une production, un artiste, et tu souhaites un accompagnement personnalisé avec Salomé.</p>
-    </div>
-    <div class="pro-grid rv rv2">
-      <div class="pro-card">
-        <div style="font-size:40px;margin-bottom:20px;">🏢</div>
-        <h3 style="font-family:'Fraunces',serif;font-size:26px;font-weight:600;color:var(--ink);margin-bottom:12px;">Formation directement chez vous</h3>
-        <p style="font-size:15px;color:var(--textm);line-height:1.75;margin-bottom:24px;">• Masterclass • Entreprise • Théâtre • Théâtre • Production</p>
-        <div style="display:flex;flex-direction:column;gap:10px;margin-bottom:28px;">
-          <div style="display:flex;gap:10px;font-size:14px;color:var(--textm);align-items:flex-start;">
-            <span style="color:var(--coral);font-size:16px;flex-shrink:0;">
-            </span>Formation « voix parlée » en entreprise, coaching d’artistes, intervention pour des productions ou des théâtres.<br><br>
-            - Formation sur site<br>
-            - Programme sur mesure selon les besoins énoncés<br>
-            - Coaching individuel ou en groupe<br>
-            - Certifiée organisme de formation</div>
-       </div>
-
-       <!-- Form contact entreprise b2B -->
-       <div class="b2b-form-shell">
-         <form id="b2bForm" class="b2b-form" action="#" method="POST">
-           <div class="form-grid-2">
-             <div>
-               <label class="field-label field-label-light">Nom & prénom</label>
-               <input type="text" name="nom" class="field-input field-input-light" placeholder="Marie Dupont" required>
-             </div>
-             <div>
-               <label class="field-label field-label-light">Email</label>
-               <input type="email" name="email" class="field-input field-input-light" placeholder="marie@email.com" required>
-             </div>
-           </div>
-
-           <div class="form-grid-2">
-             <div>
-               <label class="field-label field-label-light">Téléphone</label>
-               <input type="tel" name="telephone" class="field-input field-input-light" placeholder="+33 6 XX XX XX XX">
-             </div>
-             <div>
-               <label class="field-label field-label-light">Sujet</label>
-               <input type="text" name="objet" class="field-input field-input-light" placeholder="Masterclass, entreprise, production...">
-             </div>
-           </div>
-
-           <label class="field-label field-label-light">Message</label>
-           <textarea name="message" class="field-textarea field-textarea-light" rows="4" placeholder="Décrivez brièvement votre besoin, le contexte, le nombre de personnes, le lieu, les dates souhaitées..."></textarea>
-
-           <button type="submit" class="b2b-submit-btn">Envoyer →</button>
-         </form>
-       </div>
-
-
-        <div id="b2bFormWrap" style="display:none;">
-        <form id="b2bForm" onsubmit="submitB2B(event)" action="https://formspree.io/f/FORMSPREE_ID" method="POST">
-          <div class="form-grid-2">
-            <div><label class="field-label">Votre nom</label><input type="text" name="nom" class="field-input" placeholder="Marie Dupont" required></div>
-            <div><label class="field-label">Structure / Production</label><input type="text" name="structure" class="field-input" placeholder="Théâtre du Nord" required></div>
-          </div>
-          <label class="field-label">Email professionnel</label>
-          <input type="email" name="email" class="field-input" placeholder="contact@structure.fr" required>
-          <label class="field-label">Téléphone</label>
-          <input type="tel" name="telephone" class="field-input" placeholder="+33 6 XX XX XX XX">
-          <label class="field-label">Votre projet</label>
-          <textarea name="message" class="field-textarea" rows="3" placeholder="Décrivez votre équipe, le contexte, vos besoins..."></textarea>
-          <button type="submit" class="btn-main" style="width:100%;justify-content:center;">Envoyer ma demande →</button>
-        </form>
-        </div><!-- end b2bFormWrap -->
-        <div id="b2b-merci" style="display:none;background:rgba(155,110,168,.08);border:1px solid rgba(155,110,168,.3);border-radius:12px;padding:16px;text-align:center;margin-top:12px;"><p style="font-size:15px;font-weight:600;color:var(--ink);">✅ Message reçu !</p><p style="font-size:13px;color:var(--textm);margin-top:4px;">Salomé vous répondra sous 48h.</p></div>
-      </div>
-
-      <div class="pro-card">
-        <!-- <div style="font-size:40px;margin-bottom:20px;">📍</div> -->
-        <h3 style="font-family:'Fraunces',serif;font-size:26px;font-weight:600;color:var(--ink);margin-bottom:12px;">Séances individuelles</h3>
-        <p style="font-size:15px;color:var(--textm);line-height:1.75;margin-bottom:28px;">Consultations en cabinet à Paris. Bilan vocal complet ou suivi thérapeutique personnalisé</p>
-        <div style="display:flex;flex-direction:column;gap:16px;margin-bottom:32px;">
-          <div class="soin-card">
-            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
-              <strong style="font-size:16px;color:var(--ink);">Séance diagnostique</strong><span style="font-family:'Fraunces',serif;font-size:24px;font-weight:700;color:var(--coral);">150€</span></div><p style="font-size:13px;color:var(--textm);line-height:1.5;">Bilan ostéopathique vocal complet, identification des blocages, recommandations personnalisées. Durée : 1h.</p></div>
-          <div class="soin-card featured"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
-            <div>
-            <strong style="font-size:16px;color:var(--ink);">Pack 5 séances</strong>
-            <span style="display:block;font-size:11px;color:var(--coral);font-weight:700;margin-top:2px;">⭐ RECOMMANDÉ</span>
-          </div><span style="font-family:'Fraunces',serif;font-size:24px;font-weight:700;color:var(--coral);">680€</span>
-        </div>
-        <p style="font-size:13px;color:var(--textm);line-height:1.5;">Suivi thérapeutique sur 5 séances. Programme progressif adapté. Économie de 70€.</p></div>
-        </div>
-        <button onclick="openBooking()" class="btn-main" style="display:flex;justify-content:center;width:100%;">
-          📅  Prendre rendez-vous →
-        </button>
-        <!-- <p style="font-size:12px;color:var(--textm);text-align:center;margin-top:12px;">📍 Paris · Paiement sécurisé · Confirmation immédiate</p> -->
-      </div>
-    </div>
-  </div>
-</section>
 
 <!-- PAYMENT PAGE -->
 <!-- <section id="paiement" style="background:var(--cream2);border-top:1px solid rgba(0,0,0,.06);">
@@ -1178,30 +1520,80 @@ setTimeout(function() {
 }, 800);
 
 // ── VIDEO CAROUSEL AUTO-SCROLL ──
-var vidIdx = 0, vidTotal = 5, vidAuto;
-function vidMove(dir) { vidGo((vidIdx + dir + vidTotal) % vidTotal); }
-function vidGo(i) {
-  vidIdx = i;
-  var track = document.getElementById('vidTrack');
-  if(!track) return;
-  var cards = track.querySelectorAll('.vid-card');
-  if(!cards.length) return;
-  // getBoundingClientRect = vraie largeur même si offsetWidth = 0
-  var rect = cards[0].getBoundingClientRect();
-  var cardW = (rect.width > 0 ? rect.width : cards[0].offsetWidth) + 16;
-  if(cardW <= 16) cardW = 200; // fallback
-  track.style.transform = 'translate3d(' + (-vidIdx * cardW) + 'px, 0, 0)';
-  document.querySelectorAll('.vid-dot').forEach(function(d, j) { d.classList.toggle('on', j === vidIdx); });
-  track.querySelectorAll('video').forEach(function(v) { v.pause(); });
-  // Recalculer au resize
-  window._lastCardW = cardW;
+var vidIdx = 0, vidAuto;
+
+function vidVisibleCount() {
+  if (window.innerWidth <= 540) return 2;
+  if (window.innerWidth <= 900) return 2;
+  return 3;
 }
+
+function vidPageCount() {
+  var track = document.getElementById('vidTrack');
+  if (!track) return 1;
+
+  var cards = track.querySelectorAll('.vid-card');
+  if (!cards.length) return 1;
+
+  return Math.max(1, cards.length - vidVisibleCount() + 1);
+}
+
+function vidCardStep() {
+  var track = document.getElementById('vidTrack');
+  if (!track) return 0;
+
+  var cards = track.querySelectorAll('.vid-card');
+  if (!cards.length) return 0;
+
+  var rect = cards[0].getBoundingClientRect();
+  var styles = window.getComputedStyle(track);
+  var gap = parseFloat(styles.gap) || 16;
+
+  var cardW = (rect.width > 0 ? rect.width : cards[0].offsetWidth) + gap;
+  if (cardW <= gap) cardW = 200;
+
+  return cardW;
+}
+
+function vidMove(dir) {
+  var max = vidPageCount() - 1;
+  var next = vidIdx + dir;
+
+  if (next < 0) next = max;
+  if (next > max) next = 0;
+
+  vidGo(next);
+}
+
+function vidGo(i) {
+  var track = document.getElementById('vidTrack');
+  if (!track) return;
+
+  var cards = track.querySelectorAll('.vid-card');
+  if (!cards.length) return;
+
+  var max = vidPageCount() - 1;
+  vidIdx = Math.max(0, Math.min(i, max));
+
+  var moveX = vidCardStep() * vidIdx;
+  track.style.transform = 'translate3d(' + (-moveX) + 'px, 0, 0)';
+
+  document.querySelectorAll('.vid-dot').forEach(function(d, j) {
+    d.classList.toggle('on', j === vidIdx);
+  });
+
+  track.querySelectorAll('video').forEach(function(v) {
+    v.pause();
+  });
+}
+
 function startVidAuto() {
   clearInterval(vidAuto);
   vidAuto = setInterval(function() {
     vidMove(1);
   }, 4500);
 }
+
 function stopVidAuto() {
   clearInterval(vidAuto);
 }
@@ -1210,7 +1602,7 @@ document.addEventListener('DOMContentLoaded', function() {
   var wrap = document.querySelector('.vid-scroll-wrap');
 
   vidIdx = 0;
-  vidGo(0); // force le carousel à commencer au début
+  vidGo(0);
 
   if (wrap) {
     wrap.addEventListener('mouseenter', stopVidAuto);
@@ -1218,12 +1610,11 @@ document.addEventListener('DOMContentLoaded', function() {
   }
 
   window.addEventListener('resize', function() {
-    window._lastCardW = 0;
     vidGo(vidIdx);
   });
 
   setTimeout(function() {
-    vidGo(0);      // second reset une fois la mise en page stabilisée
+    vidGo(0);
     startVidAuto();
   }, 150);
 });
@@ -1306,11 +1697,39 @@ document.addEventListener('DOMContentLoaded', function() {
 
 // ── TABS ──
 function switchTab(name, btn) {
-  document.querySelectorAll('.tab-content').forEach(function(t) { t.style.display = 'none'; });
-  document.querySelectorAll('.tab-btn').forEach(function(b) { b.classList.remove('active'); });
-  document.getElementById('tab-' + name).style.display = 'block';
+  const panel = document.getElementById('tab-' + name);
+  const panelsWrapper = document.querySelector('.tab-panels');
+
+  document.querySelectorAll('.tab-content').forEach(function(t) {
+    t.style.display = 'none';
+  });
+
+  document.querySelectorAll('.tab-btn').forEach(function(b) {
+    b.classList.remove('active');
+  });
+
+  panel.style.display = 'block';
   btn.classList.add('active');
+
+  if (window.innerWidth <= 768) {
+    btn.insertAdjacentElement('afterend', panel);
+  } else {
+    panelsWrapper.appendChild(panel);
+  }
 }
+
+window.addEventListener('resize', function() {
+  const activeBtn = document.querySelector('.tab-btn.active');
+  if (!activeBtn) return;
+
+  if (activeBtn.getAttribute('onclick').includes('resonne')) {
+    switchTab('resonne', activeBtn);
+  } else if (activeBtn.getAttribute('onclick').includes('performe')) {
+    switchTab('performe', activeBtn);
+  } else if (activeBtn.getAttribute('onclick').includes('rayonne')) {
+    switchTab('rayonne', activeBtn);
+  }
+});
 
 // ── MODULES ──
 function tMod(el) {
