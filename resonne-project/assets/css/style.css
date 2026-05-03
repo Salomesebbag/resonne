@@ -2651,3 +2651,116 @@ footer{background:var(--ink);padding:60px 80px 40px;}
     animation-duration:6s !important;
   }
 }
+
+.lm-button-only {
+  display: flex;
+  align-items: center;
+}
+
+.lm-button-only .btn-main {
+  width: auto;
+  min-width: 300px;
+  justify-content: center;
+  text-decoration: none;
+}
+
+@media (max-width: 768px) {
+  .lm-button-only .btn-main {
+    width: 100%;
+    min-width: 0;
+  }
+}
+
+.lm-systeme-form {
+  max-width: 520px;
+  margin-top: 28px;
+}
+
+/* On force Systeme.io à prendre ton style */
+/* FORMULAIRE SYSTEME.IO - LEAD MAGNET */
+.lm-systeme-form {
+  max-width: 620px !important;
+  margin-top: 34px !important;
+  overflow: visible !important;
+}
+
+.lm-systeme-form,
+.lm-systeme-form * {
+  font-family: 'DM Sans', sans-serif !important;
+  box-shadow: none !important;
+}
+
+.lm-systeme-form form {
+  display: flex !important;
+  align-items: center !important;
+  gap: 14px !important;
+  background: transparent !important;
+  border: 0 !important;
+  padding: 0 !important;
+}
+
+.lm-systeme-form input {
+  width: 300px !important;
+  height: 64px !important;
+  border-radius: 999px !important;
+  border: 2px solid rgba(0,0,0,.10) !important;
+  background: #fff !important;
+  padding: 0 26px !important;
+  font-size: 18px !important;
+  color: var(--text) !important;
+}
+
+.lm-systeme-form input::placeholder {
+  color: var(--textm) !important;
+}
+
+.lm-systeme-form button,
+.lm-systeme-form [type="submit"] {
+  height: 64px !important;
+  min-width: 300px !important;
+  border-radius: 999px !important;
+  border: none !important;
+  background: linear-gradient(135deg,var(--coral),var(--rose)) !important;
+  color: white !important;
+  padding: 0 34px !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  line-height: 1.1 !important;
+  box-shadow: 0 12px 32px rgba(155,110,168,.4) !important;
+  cursor: pointer !important;
+}
+
+@media (max-width:768px) {
+  .lm-systeme-form form {
+    flex-direction: column !important;
+    align-items: stretch !important;
+  }
+
+  .lm-systeme-form input,
+  .lm-systeme-form button,
+  .lm-systeme-form [type="submit"] {
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+}
+
+<style>
+.lm-systeme-form input {
+  height:64px !important;
+  border-radius:999px !important;
+  padding:0 26px !important;
+  border:2px solid rgba(0,0,0,.10) !important;
+  background:#fff !important;
+  font-family:'DM Sans', sans-serif !important;
+}
+
+.lm-systeme-form button {
+  height:64px !important;
+  border-radius:999px !important;
+  background:linear-gradient(135deg,var(--coral),var(--rose)) !important;
+  color:#fff !important;
+  padding:0 34px !important;
+  font-weight:700 !important;
+  font-family:'DM Sans', sans-serif !important;
+}
+</style>

@@ -168,18 +168,14 @@
         <img src="assets/images/salome.jpg" alt="Salomé Sebbag — Ostéopathe de la Voix">
         <div style="position:absolute;bottom:0;left:0;right:0;height:35%;background:linear-gradient(to top,rgba(155,110,168,.35),transparent);"></div>
         <div style="position:absolute;bottom:16px;left:16px;background:rgba(255,255,255,.95);border-radius:10px;padding:10px 14px;">
-          <div style="font-size:12px;font-weight:700;color:var(--ink);">🏆 Le Roi Lion · Mogador</div>
           <div style="font-size:11px;color:var(--textm);margin-top:2px;">+1000 voix accompagnées</div>
         </div>
       </div>
     </div>
     <div class="hero-img-area rv rv2">
-      <div class="hero-tag-bubble">🏆 Le Roi Lion · Mogador</div>
       <div class="hero-img-frame">
         <img src="assets/images/salome.jpg" alt="Salomé Sebbag — Ostéopathe de la Voix">
       </div>
-      <div class="float-card fc-bot"><span class="fc-ico">🛡️</span><div class="fc-t"><strong>Garantie 14 jours</strong><span>Satisfait ou remboursé</span></div></div>
-      <div class="float-card fc-top"><span class="fc-ico">✅</span><div class="fc-t"><strong>Qualiopi</strong><span>Formation certifiée</span></div></div>
     </div>
   </div>
 </section>
@@ -343,23 +339,34 @@
         <p class="sp">Les 4 clés pour chanter sans forcer.</p>
       </div>
 
-      <div id="lm-cta">
-        <div class="lm-input-row">
-          <input type="email" id="lmEmail" class="lm-input" placeholder="Ton adresse email">
-          <button onclick="accessLM()" class="btn-main">Accéder à la vidéo gratuite →</button>
-        </div>
-        <p style="font-size:12px;color:var(--textm);margin-top:10px;padding-left:4px;">
-          Aucun spam. Désabonnement en un clic.
-        </p>
-      </div>
 
-      <div id="lm-merci">
-        <p style="font-size:16px;font-weight:600;color:var(--text);">🎉 C'est parti ! Vérifie ta boîte mail.</p>
-        <p style="font-size:14px;color:var(--textm);margin-top:6px;">
-          Le lien d'accès à ta vidéo gratuite arrive dans quelques secondes.
-        </p>
+  <!-- REDIRECTION PAGE LEAD MAGNET SYSTEM IO -->
+      <!-- <div id="lm-cta">
+        <div class="lm-input-row lm-button-only">
+          <a
+            href="https://app.osteodelavoix.com/bfa44175"
+            target="_blank"
+            rel="noopener"
+            class="btn-main"
+          >
+            Accéder à la vidéo gratuite →
+          </a>
+        </div>
+      </div> -->
+
+
+
+      <!-- Envoi du champs email dans system io automatiquement  -->
+
+      <div id="lm-cta">
+        <div class="lm-systeme-form">
+          <script id="form-script-tag-23863600" src="https://app.osteodelavoix.com/public/remote/page/40549130bc88aff526b843c31adb74a95e33ca2b.js"></script>
+        </div>
       </div>
-    </div>
+</div> <!-- ferme .lm-content -->
+
+
+
 
     <div class="lm-preview-card">
       <img src="https://unizic.com/wp-content/uploads/2023/08/unizic-cours-de-chant-en-ligne.png" alt="Aperçu de la vidéo gratuite">
@@ -900,7 +907,12 @@
 
   <div class="tab-content" id="tab-performe" style="display:none;">
       <div class="tab-header"><div><h3 class="tab-h">Performe <br><br>Stage Intensif 3 Jours</h3>
-        <p class="tab-desc">3 jours en immersion totale pour transformer ta voix durablement.<br>Guidée et personnalisée.</p></div><div class="tab-price-block"><div class="tab-price" style="font-size:28px;padding-top:8px;"></div><div class="tab-price-sub">Places limitées · Sur candidature</div><button onclick="openMeet('performe')" class="btn-tab-cta" style="background:linear-gradient(135deg,var(--coral),var(--rose));border:none;cursor:pointer;font-family:'DM Sans',sans-serif;">Je m’inscris à la prochaine date →</button></div></div>
+        <p class="tab-desc">3 jours en immersion totale pour transformer ta voix durablement.<br>Guidée et personnalisée.</p></div><div class="tab-price-block"><div class="tab-price" style="font-size:28px;padding-top:8px;"></div><div class="tab-price-sub">Places limitées · Sur candidature</div>
+        <button onclick="openPerformePopup()" class="btn-tab-cta" style="background:linear-gradient(135deg,var(--coral),var(--rose));border:none;cursor:pointer;font-family:'DM Sans',sans-serif;">
+          Je m’inscris à la prochaine date →
+        </button>
+      </div>
+    </div>
       <div class="performe-grid">
         <div class="pday"><div class="pday-num">Jour 1</div><div class="pday-title">Libérer le corps</div><div class="pday-desc">Bilan ostéopathique individuel, travail des tensions profondes, séances de relâchement en groupe.</div><div class="mod-pills" style="margin-top:14px;"><span class="mod-pill">🩺 Bilan individuel</span><span class="mod-pill">🧘 Relâchement collectif</span></div></div>
         <div class="pday"><div class="pday-num">Jour 2</div><div class="pday-title">Construire la technique</div><div class="pday-desc">Modules techniques en profondeur : soutien, respiration, larynx, résonateurs. Mise en pratique sur des chansons réelles.</div><div class="mod-pills" style="margin-top:14px;"><span class="mod-pill">🎶 Technique vocale</span><span class="mod-pill">🎵 Mise en pratique</span></div></div>
@@ -960,7 +972,7 @@
 </section> -->
 
 <!-- QUIZ -->
-<section id="quiz">
+<!-- <section id="quiz">
   <div class="quiz-wrap">
     <div class="quiz-card">
       <div class="qz" id="qz-intro"><div class="qz-label">✨ Diagnostic vocal gratuit</div><h2 class="qz-h">Quel <em>programme</em> est fait pour toi ?</em></h2><p class="qz-sub">Découvre quel accompagnement te correspond le mieux.</p><button class="btn-main" onclick="startQz()" style="margin:0 auto;display:inline-flex;">Répondre au questionnaire →</button></div>
@@ -973,11 +985,12 @@
         <div id="qz-s4" style="display:none;"><div class="qz-q">Ton objectif avec Résonne ?</div><div class="qz-opts"><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">🔓</span>Libérer ma voix</div><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">🚀</span>Développer ma puissance</div><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">😌</span>Retrouver le plaisir</div><div class="qz-opt" onclick="selOpt(this)"><span class="qz-opt-ico">🏆</span>Professionnaliser</div></div></div>
         <div class="qz-nav"><button class="btn-qz-back" id="qzBack" onclick="qzPrev()" style="display:none;">← Retour</button><button class="btn-qz-next" id="qzNext" onclick="qzNext()" disabled>Continuer →</button></div>
       </div>
-      <div class="qz" id="qz-form" style="display:none;"><div class="qz-label">Presque là ✦</div><h2 class="qz-h" style="font-size:28px;">Où envoyer ton analyse ?</h2><p class="qz-sub" style="margin-bottom:28px;">Profil vocal + exercices — gratuitement.</p><div style="max-width:360px;margin:0 auto;"><input type="text" class="qz-input" placeholder="Ton prénom" id="qzPrenom"><input type="email" class="qz-input" placeholder="Ton adresse email" id="qzEmail"><button class="btn-main" onclick="submitQz()" style="width:100%;justify-content:center;border-radius:12px;">Recevoir mon analyse →</button><p style="font-size:12px;color:rgba(255,255,255,.2);text-align:center;margin-top:12px;">Aucun spam.</p></div></div>
+      <div class="qz" id="qz-form" style="display:none;"><div class="qz-label">Presque là ✦</div><h2 class="qz-h" style="font-size:28px;">Où envoyer ton analyse ?</h2>
+      <div style="max-width:360px;margin:0 auto;"><input type="text" class="qz-input" placeholder="Ton prénom" id="qzPrenom"><input type="email" class="qz-input" placeholder="Ton adresse email" id="qzEmail"><button class="btn-main" onclick="submitQz()" style="width:100%;justify-content:center;border-radius:12px;">Recevoir mon analyse →</button><p style="font-size:12px;color:rgba(255,255,255,.2);text-align:center;margin-top:12px;">Aucun spam.</p></div></div>
       <div class="qz" id="qz-result" style="display:none;"><div style="font-size:60px;margin-bottom:20px;">✦</div><h2 class="qz-h" id="qzResTitle"></h2><p class="qz-sub" id="qzResText" style="margin-bottom:32px;"></p><a href="#paiement" class="btn-main" style="margin:0 auto;display:inline-flex;">Rejoindre Résonne →</a></div>
     </div>
   </div>
-</section>
+</section> -->
 
 <!-- PRO + CABINET -->
 <section id="pro">
@@ -1746,13 +1759,13 @@ function tFq(el) {
 }
 
 // ── LEAD MAGNET ──
-function accessLM() {
-  var e = document.getElementById('lmEmail').value;
-  if(!e || !e.includes('@')) { alert('Merci de saisir une adresse email valide.'); return; }
-  // TODO: send to Systeme.io / Mailchimp webhook
-  document.getElementById('lm-cta').style.display = 'none';
-  document.getElementById('lm-merci').style.display = 'block';
-}
+// function accessLM() {
+//   var e = document.getElementById('lmEmail').value;
+//   if(!e || !e.includes('@')) { alert('Merci de saisir une adresse email valide.'); return; }
+//   // TODO: send to Systeme.io / Mailchimp webhook
+//   document.getElementById('lm-cta').style.display = 'none';
+//   document.getElementById('lm-merci').style.display = 'block';
+// }
 
 // ── QUIZ ──
 var qzStep = 0, qzTotal = 5, qzAnswers = [];
@@ -2255,7 +2268,26 @@ function logoMove(dir) {
 
 })();
 
+
+
 </script>
+
+<script>
+window.openPerformePopup = function () {
+  const oldScript = document.getElementById("form-script-tag-23829386");
+  if (oldScript) oldScript.remove();
+
+  const script = document.createElement("script");
+  script.id = "form-script-tag-23829386";
+  script.src = "https://salomesebbag-osteopathe.systeme.io/public/remote/page/404719527d44cb062846116708779c3c4eaeb201.js";
+  script.async = true;
+
+  document.body.appendChild(script);
+};
+</script>
+
+<!--
+
 <!--
 <div class="booking-modal" id="bookingModal">
   <div class="booking-box">
@@ -2425,4 +2457,9 @@ function logoMove(dir) {
 
   </div>
 </div>
+
+
 -->
+
+</body>
+</html>
