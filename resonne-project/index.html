@@ -18,7 +18,7 @@
 <!-- STICKY CTA -->
 <div class="sticky-cta" id="stickyCta">
   <button class="sticky-close" id="stickyClose">×</button>
-  <a href="#paiement" class="sticky-btn sticky-btn-gold">
+  <a href="#" onclick="return openResonne(event)" class="sticky-btn sticky-btn-gold">
     🔒 Rejoindre Résonne · 597€ →
   </a>
   <button class="sticky-btn" onclick="goToTab('performe')" style="border:none;cursor:pointer;font-family:'DM Sans',sans-serif;">
@@ -34,7 +34,7 @@
     <a href="#temoignages">Avis</a>
     <a href="#pricing">Tarifs</a>
     <a href="#pro" style="background:rgba(74,158,137,.12);border:1px solid rgba(74,158,137,.3);color:var(--mint2);padding:8px 16px;border-radius:50px;font-size:13px;font-weight:600;">🏢 Entreprises</a>
-    <a href="#paiement" class="nav-cta">Rejoindre →</a>
+    <a href="#" onclick="return openResonne(event)" class="nav-cta">Rejoindre →</a>
   </div>
   <button class="nav-burger" id="burgerBtn" onclick="toggleMenu()" aria-label="Menu">
     <span></span><span></span><span></span>
@@ -48,7 +48,7 @@
   <a href="#temoignages" onclick="toggleMenu()">Avis</a>
   <a href="#pro" onclick="toggleMenu()">Pro & Cabinet</a>
   <a href="#pricing" onclick="toggleMenu()">Tarifs</a>
-  <a href="#paiement" onclick="toggleMenu()" style="color:var(--coral);">→ Rejoindre Résonne</a>
+  <a href="#" onclick="toggleMenu(); return openResonne(event);" style="color:var(--coral);">→ Rejoindre Résonne</a>
 </div>
 
 <!-- FINANCEMENT TICKER -->
@@ -875,8 +875,8 @@
         <div class="tab-price-block no-price resonne-bottom-cta">
           <div class="tab-price-sub">Satisfait ou remboursé 14 jours</div>
 
-          <a href="https://VOTRE_PAGE_RESONNE.systeme.io"
-             target="_blank"
+          <a href="#"
+             onclick="return openResonne(event)"
              class="btn-tab-cta">
             Découvrir Résonne →
           </a>
@@ -1092,7 +1092,7 @@
         </div>
 
         <div class="b2b-form-shell">
-          <form id="b2bForm" class="b2b-form" action="#" method="POST">
+          <form id="b2bForm" class="b2b-form" action="" method="POST" onsubmit="return submitB2B(event)">
             <div class="form-grid-2">
               <div>
                 <label class="field-label field-label-light">Nom & prénom</label>
@@ -1125,7 +1125,7 @@
         </div>
 
         <div id="b2bFormWrap" style="display:none;">
-          <form id="b2bForm" onsubmit="submitB2B(event)" action="https://formspree.io/f/FORMSPREE_ID" method="POST">
+          <form id="b2bFormLegacy" action="" method="POST">
             <div class="form-grid-2">
               <div>
                 <label class="field-label">Votre nom</label>
@@ -1153,9 +1153,9 @@
           </form>
         </div>
 
-        <div id="b2b-merci" style="display:none;background:rgba(155,110,168,.08);border:1px solid rgba(155,110,168,.3);border-radius:12px;padding:16px;text-align:center;margin-top:12px;">
-          <p style="font-size:15px;font-weight:600;color:var(--ink);">✅ Message reçu !</p>
-          <p style="font-size:13px;color:var(--textm);margin-top:4px;">Salomé vous répondra sous 48h.</p>
+        <div id="b2b-status" role="status" style="display:none;background:rgba(155,110,168,.08);border:1px solid rgba(155,110,168,.3);border-radius:12px;padding:16px;text-align:center;margin-top:12px;">
+          <p style="font-size:15px;font-weight:600;color:var(--ink);">Formulaire temporairement indisponible.</p>
+          <p style="font-size:13px;color:var(--textm);margin-top:4px;">Écris directement à <a href="mailto:contact@resonne.fr">contact@resonne.fr</a>.</p>
         </div>
       </div>
 
@@ -1829,14 +1829,6 @@ function submitWaitlist(e) {
   document.getElementById('waitlist-merci').style.display = 'block';
 }
 
-// ── B2B FORM ──
-function submitB2B(e) {
-  e.preventDefault();
-  // Form has action="https://formspree.io/f/FORMSPREE_ID" — replace with real ID
-  document.getElementById('b2bForm').style.display = 'none';
-  document.getElementById('b2b-merci').style.display = 'block';
-}
-
 // ── PAYMENT PAGE ──
 function switchPayMethod(method) {
   document.getElementById('card-fields').style.display = method === 'card' ? 'block' : 'none';
@@ -2460,6 +2452,90 @@ window.openPerformePopup = function () {
 
 
 -->
+
+<script>
+// Destinations temporaires à remplacer avant la mise en production.
+window.RESONNE_CONFIG = Object.assign({
+  resonneUrl: 'https://osteodelavoix.fr/',
+  doctolibUrl: 'https://www.doctolib.fr/osteopathe/paris/salome-sebbag',
+  meetUrl: '',
+  b2bEndpoint: ''
+}, window.RESONNE_CONFIG || {});
+
+window.openResonne = function (event) {
+  if (event) event.preventDefault();
+  window.open(window.RESONNE_CONFIG.resonneUrl, '_blank', 'noopener');
+  return false;
+};
+
+window.openBooking = function () {
+  window.location.href = window.RESONNE_CONFIG.doctolibUrl;
+};
+
+window.openMeet = function () {
+  if (!window.RESONNE_CONFIG.meetUrl) return false;
+  window.open(window.RESONNE_CONFIG.meetUrl, '_blank', 'noopener');
+  return false;
+};
+
+window.goToTab = function (name) {
+  var tabButton = document.querySelector('.tab-btn[onclick*="' + name + '"]');
+  var programme = document.getElementById('programme');
+
+  if (tabButton && typeof window.switchTab === 'function') {
+    window.switchTab(name, tabButton);
+  }
+
+  if (programme) {
+    programme.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+};
+
+window.submitB2B = function (event) {
+  var form = event.currentTarget;
+  var status = document.getElementById('b2b-status');
+  var endpoint = window.RESONNE_CONFIG.b2bEndpoint.trim();
+
+  if (!endpoint) {
+    event.preventDefault();
+    if (status) status.style.display = 'block';
+    return false;
+  }
+
+  form.action = endpoint;
+  return true;
+};
+
+document.addEventListener('DOMContentLoaded', function () {
+  var sticky = document.getElementById('stickyCta');
+  var stickyClose = document.getElementById('stickyClose');
+  var stickyDismissed = false;
+
+  function updateStickyVisibility() {
+    if (!sticky || stickyDismissed) return;
+    sticky.classList.toggle('visible', window.scrollY > 300);
+  }
+
+  window.addEventListener('scroll', updateStickyVisibility, { passive: true });
+  if (stickyClose) {
+    stickyClose.addEventListener('click', function () {
+      stickyDismissed = true;
+      sticky.classList.remove('visible');
+    });
+  }
+  updateStickyVisibility();
+
+  if (window.RESONNE_CONFIG.meetUrl) return;
+
+  document.querySelectorAll('[onclick*="openMeet("]').forEach(function (button) {
+    button.disabled = true;
+    button.setAttribute('aria-disabled', 'true');
+    button.title = 'Lien de réservation bientôt disponible';
+    button.style.cursor = 'not-allowed';
+    button.style.opacity = '.55';
+  });
+});
+</script>
 
 </body>
 </html>
