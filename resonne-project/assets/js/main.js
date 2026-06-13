@@ -6,22 +6,6 @@ function toggleMenu() {
 }
 
 // ===============================
-// SCROLL / STICKY CTA
-// ===============================
-window.addEventListener("scroll", () => {
-  const sticky = document.getElementById("stickyCta");
-  if (window.scrollY > 300) {
-    sticky.classList.add("show");
-  } else {
-    sticky.classList.remove("show");
-  }
-});
-
-document.getElementById("stickyClose")?.addEventListener("click", () => {
-  document.getElementById("stickyCta").style.display = "none";
-});
-
-// ===============================
 // TABS PROGRAMME
 // ===============================
 function switchTab(tab, el) {

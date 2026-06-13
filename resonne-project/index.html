@@ -15,16 +15,6 @@
 <body>
 
 <!-- NAV -->
-<!-- STICKY CTA -->
-<div class="sticky-cta" id="stickyCta">
-  <button class="sticky-close" id="stickyClose">×</button>
-  <a href="#" onclick="return openResonne(event)" class="sticky-btn sticky-btn-gold">
-    🔒 Rejoindre Résonne · 597€ →
-  </a>
-  <button class="sticky-btn" onclick="goToTab('performe')" style="border:none;cursor:pointer;font-family:'DM Sans',sans-serif;">
-    🔥 Performe & Rayonne →
-  </button>
-</div>
 <nav id="navbar">
   <a href="#" class="nav-logo">Salomé Sebbag<span>.</span></a>
   <div class="nav-links">
@@ -1029,9 +1019,11 @@
 
         <!-- Calendly inline widget begin -->
 
-        <div class="calendly-inline-widget"
-        data-url="https://calendly.com/salomesebbag-osteopathe/bilan-vocal?hide_event_type_details=1&hide_gdpr_banner=1&primary_color=bc6190"
-        style="min-width:320px;height:700px;"></div>
+        <div class="calendly-card">
+          <div class="calendly-inline-widget"
+          data-url="https://calendly.com/salomesebbag-osteopathe/bilan-vocal?hide_event_type_details=1&hide_gdpr_banner=1&primary_color=bc6190"
+          style="min-width:320px;height:700px;"></div>
+        </div>
 
         <script type="text/javascript"
         src="https://assets.calendly.com/assets/external/widget.js"
@@ -2469,19 +2461,6 @@ window.openMeet = function () {
   return false;
 };
 
-window.goToTab = function (name) {
-  var tabButton = document.querySelector('.tab-btn[onclick*="' + name + '"]');
-  var programme = document.getElementById('programme');
-
-  if (tabButton && typeof window.switchTab === 'function') {
-    window.switchTab(name, tabButton);
-  }
-
-  if (programme) {
-    programme.scrollIntoView({ behavior: 'smooth', block: 'start' });
-  }
-};
-
 window.submitB2B = function (event) {
   var form = event.currentTarget;
   var status = document.getElementById('b2b-status');
@@ -2498,24 +2477,6 @@ window.submitB2B = function (event) {
 };
 
 document.addEventListener('DOMContentLoaded', function () {
-  var sticky = document.getElementById('stickyCta');
-  var stickyClose = document.getElementById('stickyClose');
-  var stickyDismissed = false;
-
-  function updateStickyVisibility() {
-    if (!sticky || stickyDismissed) return;
-    sticky.classList.toggle('visible', window.scrollY > 300);
-  }
-
-  window.addEventListener('scroll', updateStickyVisibility, { passive: true });
-  if (stickyClose) {
-    stickyClose.addEventListener('click', function () {
-      stickyDismissed = true;
-      sticky.classList.remove('visible');
-    });
-  }
-  updateStickyVisibility();
-
   if (window.RESONNE_CONFIG.meetUrl) return;
 
   document.querySelectorAll('[onclick*="openMeet("]').forEach(function (button) {

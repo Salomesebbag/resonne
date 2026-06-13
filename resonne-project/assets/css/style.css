@@ -1172,9 +1172,11 @@ nav.scrolled{background:rgba(253,248,242,.96);backdrop-filter:blur(20px);box-sha
 .soin-card{background:var(--cream2);border-radius:16px;padding:22px;border:2px solid transparent;transition:all .3s;cursor:default;margin-bottom:16px;}
 .soin-card:hover{border-color:var(--coral);}
 .soin-card.featured{background:linear-gradient(135deg,rgba(155,110,168,.08),rgba(74,158,137,.06));border:2px solid rgba(155,110,168,.2);}
+.pro-card:first-child .calendly-card{width:100%;padding:12px;background:white;border:1px solid rgba(155,110,168,.12);border-radius:20px;box-shadow:0 12px 32px rgba(28,18,35,.08);overflow:hidden;}
 .pro-card:first-child .calendly-inline-widget{width:100%;max-width:100%;min-width:0 !important;}
 @media(max-width:400px){
-  .pro-card:first-child .calendly-inline-widget{width:calc(100% + 18px);max-width:calc(100% + 18px);margin-left:-9px;}
+  .pro-card:first-child .calendly-card{width:calc(100% + 24px);max-width:calc(100% + 24px);margin-left:-12px;padding:4px;}
+  .pro-card:first-child .calendly-inline-widget{width:320px;max-width:320px;margin:0 auto;}
 }
 
 /* ── PAYMENT ── */
@@ -1768,43 +1770,6 @@ footer{background:var(--ink);padding:60px 80px 40px;}
     font-size: clamp(18px, 4vw, 22px);
     padding: 6px 24px;
   }
-}
-
-/* ── STICKY SCROLL CTA ── */
-.sticky-cta {
-  position: fixed; bottom: 24px; right: 24px; z-index: 500;
-  display: flex; flex-direction: column; align-items: flex-end; gap: 10px;
-  pointer-events: none;
-  opacity: 0; transform: translateY(20px);
-  transition: all .4s var(--tr);
-}
-.sticky-cta.visible { opacity: 1; transform: translateY(0); pointer-events: all; }
-.sticky-btn {
-  display: flex; align-items: center; gap: 10px;
-  background: linear-gradient(135deg, var(--coral), var(--rose));
-  color: white; padding: 14px 24px; border-radius: 50px;
-  font-size: 14px; font-weight: 700;
-  text-decoration: none; cursor: pointer; border: none;
-  box-shadow: 0 8px 30px rgba(155,110,168,.45);
-  font-family: 'DM Sans', sans-serif;
-  transition: all .3s; white-space: nowrap;
-}
-.sticky-btn:hover { transform: translateY(-3px); box-shadow: 0 14px 40px rgba(155,110,168,.55); }
-.sticky-btn-gold {
-  background: linear-gradient(135deg, #C8930A, #E4A43C);
-  box-shadow: 0 8px 30px rgba(200,147,10,.4);
-}
-.sticky-btn-gold:hover { box-shadow: 0 14px 40px rgba(200,147,10,.5); }
-.sticky-close {
-  background: rgba(255,255,255,.9); border: 1px solid rgba(0,0,0,.1);
-  color: var(--textm); width: 28px; height: 28px; border-radius: 50%;
-  display: flex; align-items: center; justify-content: center;
-  font-size: 14px; cursor: pointer; align-self: flex-end;
-  box-shadow: 0 2px 10px rgba(0,0,0,.1);
-}
-@media(max-width:480px) {
-  .sticky-cta { bottom: 16px; right: 16px; }
-  .sticky-btn { padding: 12px 18px; font-size: 13px; }
 }
 
 /* ── GOOGLE REVIEWS ── */
