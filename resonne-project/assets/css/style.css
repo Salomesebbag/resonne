@@ -1172,6 +1172,10 @@ nav.scrolled{background:rgba(253,248,242,.96);backdrop-filter:blur(20px);box-sha
 .soin-card{background:var(--cream2);border-radius:16px;padding:22px;border:2px solid transparent;transition:all .3s;cursor:default;margin-bottom:16px;}
 .soin-card:hover{border-color:var(--coral);}
 .soin-card.featured{background:linear-gradient(135deg,rgba(155,110,168,.08),rgba(74,158,137,.06));border:2px solid rgba(155,110,168,.2);}
+.pro-card:first-child .calendly-inline-widget{width:100%;max-width:100%;min-width:0 !important;}
+@media(max-width:400px){
+  .pro-card:first-child .calendly-inline-widget{width:calc(100% + 18px);max-width:calc(100% + 18px);margin-left:-9px;}
+}
 
 /* ── PAYMENT ── */
 /* #paiement{background:var(--cream2);}
